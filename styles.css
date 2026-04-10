@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #111;
+    color: white;
+    transition: 0.5s;
+}
+
+/* LOGIN */
+.login {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: #222;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    animation: slide 1s ease;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkred;
+}
+
+/* APP */
+.container {
+    display: none;
+    padding: 20px;
+    animation: fade 1s ease;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* PERFIL */
+.perfil-card {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.perfil-card img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+/* MOTOS */
+.motos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TEMA CLARO */
+.light {
+    background: #f4f4f4;
+    color: black;
+}
+
+.light .card {
+    background: white;
+}
+
+/* ANIMACIONES */
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slide {
+    from {transform: translateY(-50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
